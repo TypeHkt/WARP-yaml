@@ -1,0 +1,11 @@
+{
+  "name": "warp-yaml",
+  "main": "_worker.js",
+  "compatibility_date": "2024-11-06",
+  "workers_dev": true,
+  "keep_vars": true,
+  "observability": { "enabled": true },
+  "kv_namespaces": [
+    { "binding": "KV", "id": "bcdaf9c5aa4f4d5d8d83d1a1d2e51d40" }
+  ]
+}
