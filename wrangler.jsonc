@@ -6,6 +6,6 @@
   "keep_vars": true,
   "observability": { "enabled": true },
   "kv_namespaces": [
-    { "binding": "KV", "id": "bcdaf9c5aa4f4d5d8d83d1a1d2e51d40" }
+    { "binding": "KV", "id": "0535cc49aa9b48c089cdfc39986c9d01" }
   ]
 }
